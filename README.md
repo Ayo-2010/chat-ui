@@ -2,6 +2,14 @@
 
 A modern messenger front end with a fake bot that answers in every conversation.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Four switchable conversations in a sidebar, each with an avatar letter and a live preview
